@@ -1,14 +1,14 @@
 # context-mode
 - Repo: https://github.com/mksglu/context-mode · ⭐ 33.1k（2026-11-01）· License: NOASSERTION
 - 功能 / What: 工具输出沙箱化省上下文
-- 状态 / Status: **测试中 · Day 7 (2026-11-08) / Testing · Day 7**
+- 状态 / Status: **测试中 · Day 21 (2026-11-22) / Testing · Day 21**
 
 ## 测试检查点 / Test checkpoints（仅客观数据 / objective data only）
 | Day | 日期 Date | 部署状态 Deploy | 关键指标 Metrics | 成本 Cost | 故障 Incidents |
 |---|---|---|---|---|---|
 | D7 | 2026-11-08 | 未运行 / not run（本地克隆仍在；当前找到 11 个 SKILL.md） | 工具调用次数：0 / tool invocations: 0 | $0 | 无 / none |
-| D14 | | | | | |
-| D21 | | | | | |
+| D14 | 2026-11-15 | 例程未完成，无同期记录 / scheduled run did not complete (2026-11-16); no contemporaneous record | — | — | — |
+| D21 | 2026-11-22 | 未运行 / not run（本地克隆仍在；当前找到 11 个 SKILL.md） | 工具调用次数：0 / tool invocations: 0 | $0 | 无 / none |
 | D28 | | | | | |
 | D35 | | | | | |
 | D42 | | | | | |
