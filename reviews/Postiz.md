@@ -1,7 +1,7 @@
 # Postiz
 - Repo: https://github.com/gitroomhq/postiz-app · ⭐ 40.4k（2026-11-01）· License: AGPL-3.0
 - 功能 / What: 社媒排程 28+ 平台
-- 状态 / Status: **测试中 · Day 21 (2026-11-22) / Testing · Day 21**
+- 状态 / Status: **测试中 · Day 35 (2026-12-06) / Testing · Day 35**
 
 ## 测试检查点 / Test checkpoints（仅客观数据 / objective data only）
 | Day | 日期 Date | 部署状态 Deploy | 关键指标 Metrics | 成本 Cost | 故障 Incidents |
@@ -9,8 +9,8 @@
 | D7 | 2026-11-08 | 自建未启动 / self-hosted not running（需 Docker+PostgreSQL+Redis；无 Docker，PostgreSQL :5432 无响应）。已安装的 Postiz 连接器未授权（needsAuth，可用工具 0） | 排程发送数：0 / scheduled posts: 0 | $0 | 无运行故障 / no runtime incidents |
 | D14 | 2026-11-15 | 例程未完成，无同期记录 / scheduled run did not complete (2026-11-16); no contemporaneous record | — | — | — |
 | D21 | 2026-11-22 | 自建未启动 / self-hosted not running（需 Docker+PostgreSQL+Redis；无 docker CLI，无相关容器在运行，PostgreSQL :5432 无响应）。已安装的 Postiz 连接器未授权（needsAuth，可用工具 0） | 排程发送数：0 / scheduled posts: 0 | $0 | 无运行故障 / no runtime incidents |
-| D28 | | | | | |
-| D35 | | | | | |
+| D28 | 2026-11-29 | 例程未完成，无同期记录 / scheduled run did not complete (2026-11-30); no contemporaneous record | — | — | — |
+| D35 | 2026-12-06 | 自建未启动 / self-hosted not running（需 Docker+PostgreSQL+Redis；无 docker CLI，无相关容器在运行，PostgreSQL :5432 无响应）。已安装的 Postiz 连接器未授权（needsAuth，可用工具 0） | 排程发送数：0 / scheduled posts: 0 | $0 | 无运行故障 / no runtime incidents |
 | D42 | | | | | |
 
 > 测试期间不写意见；最终评分与结论在测试结束后填写。 No opinions during testing; final scores and verdict after the test ends.
