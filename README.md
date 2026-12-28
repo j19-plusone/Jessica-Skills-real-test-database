@@ -28,30 +28,30 @@ git clone https://github.com/j19-plusone/Jessica-Skills-real-test-database && op
 ## English
 **What this is**: hands-on reviews of 19 open-source growth tools and agent skills. Each entry states its real test level (tested / partial / structure-checked / README-only), scores effectiveness, value, ease and cost from 1–10, and gives a Keep / Drop / Ban recommendation (confirmed by Jessica on 2026-11-01). Tools with legal or ToS risk are listed as banned and not scored. The ranking is below; details live in `reviews/`.
 
-## 排名 / Ranking（初步筛选 · 非最终 / initial screening, not final）
+## 排名 / Ranking（最终建议 · 待 Jessica 确认 / final recommendation, pending Jessica confirmation）
 | # | Tool | ⭐ | 效果 Eff | 价值 Value | 易用 Ease | 成本 Cost | 总分 Overall | 测试 Test | 选择 Choice* |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | [ui-ux-pro-max-skill](reviews/ui-ux-pro-max-skill.md) | 143.5k | 9 | 9 | 9 | 10 | **9.2** | 实测 | 保留（初筛 / screening） |
-| 2 | [Umami](reviews/Umami.md) | 39.8k | 8 | 9 | 8 | 9 | **8.5** | 仅评审 | 保留（初筛 / screening） |
-| 3 | [superpowers](reviews/superpowers.md) | 310.2k | 8 | 8 | 8 | 10 | **8.5** | 实测(结构) | 保留（初筛 / screening） |
-| 4 | [listmonk](reviews/listmonk.md) | 24.1k | 8 | 8 | 8 | 9 | **8.2** | 部分实测 | 保留（初筛 / screening） |
-| 5 | [PostHog](reviews/PostHog.md) | 40.6k | 9 | 9 | 6 | 7 | **7.8** | 仅评审 | 保留（初筛 / screening） |
-| 6 | [caveman](reviews/caveman.md) | 116.6k | 7 | 7 | 7 | 9 | **7.5** | 实测(结构) | 保留（初筛 / screening） |
-| 7 | [Ghost](reviews/Ghost.md) | 55.6k | 8 | 8 | 6 | 7 | **7.2** | 仅评审 | 保留（初筛 / screening） |
-| 8 | [Postiz](reviews/Postiz.md) | 40.4k | 8 | 8 | 5 | 7 | **7.0** | 仅评审 | 保留（初筛 / screening） |
-| 9 | [Plausible](reviews/Plausible.md) | 29.7k | 8 | 7 | 6 | 7 | **7.0** | 仅评审 | 删除（初筛 / screening） |
-| 10 | [SerpBear](reviews/SerpBear.md) | 2.2k | 6 | 7 | 7 | 8 | **7.0** | 实测 | 保留（初筛 / screening） |
-| 11 | [context-mode](reviews/context-mode.md) | 33.1k | 7 | 6 | 7 | 8 | **7.0** | 实测(结构) | 保留（初筛 / screening） |
-| 12 | [GrowthBook](reviews/GrowthBook.md) | 8.6k | 7 | 6 | 6 | 7 | **6.5** | 仅评审 | 删除（初筛 / screening） |
-| 13 | [OpenMontage](reviews/OpenMontage.md) | 74.1k | 8 | 8 | 4 | 5 | **6.2** | 仅评审 | 保留（初筛 / screening） |
-| 14 | [Matomo](reviews/Matomo.md) | 22.0k | 7 | 6 | 4 | 7 | **6.0** | 仅评审 | 删除（初筛 / screening） |
-| 15 | [claude-mem](reviews/claude-mem.md) | 108.2k | 6 | 5 | 5 | 8 | **6.0** | 实测(结构) | 删除（初筛 / screening） |
-| 16 | [Mautic](reviews/Mautic.md) | 10.9k | 7 | 6 | 3 | 6 | **5.5** | 仅评审 | 删除（初筛 / screening） |
-| — | [rea](reviews/rea.md) | 416.4k | — | — | — | — | **—** | 未运行 | 禁用（初筛 / screening） |
-| — | [pentagi](reviews/pentagi.md) | 32.9k | — | — | — | — | **—** | 未运行 | 禁用（初筛 / screening） |
-| — | [free-claude-code](reviews/free-claude-code.md) | 65.5k | — | — | — | — | **—** | 未运行 | 禁用（初筛 / screening） |
+| 1 | [ui-ux-pro-max-skill](reviews/ui-ux-pro-max-skill.md) | 143.5k | 9 | 9 | 9 | 10 | **9.2** | 实测 | 保留（最终建议，待确认 / recommended） |
+| 2 | [Umami](reviews/Umami.md) | 39.8k | 8 | 9 | 8 | 9 | **8.5** | 仅评审 | 保留（最终建议，待确认 / recommended） |
+| 3 | [superpowers](reviews/superpowers.md) | 310.2k | 8 | 8 | 8 | 10 | **8.5** | 实测(结构) | 保留（最终建议，待确认 / recommended） |
+| 4 | [listmonk](reviews/listmonk.md) | 24.1k | 8 | 8 | 8 | 9 | **8.2** | 部分实测 | 保留（最终建议，待确认 / recommended） |
+| 5 | [PostHog](reviews/PostHog.md) | 40.6k | 9 | 9 | 6 | 7 | **7.8** | 仅评审 | 保留（最终建议，待确认 / recommended） |
+| 6 | [caveman](reviews/caveman.md) | 116.6k | 7 | 7 | 7 | 9 | **7.5** | 实测(结构) | 保留（最终建议，待确认 / recommended） |
+| 7 | [Ghost](reviews/Ghost.md) | 55.6k | 8 | 8 | 6 | 7 | **7.2** | 仅评审 | 保留（最终建议，待确认 / recommended） |
+| 8 | [Postiz](reviews/Postiz.md) | 40.4k | 8 | 8 | 5 | 7 | **7.0** | 仅评审 | 保留（最终建议，待确认 / recommended） |
+| 9 | [Plausible](reviews/Plausible.md) | 29.7k | 8 | 7 | 6 | 7 | **7.0** | 仅评审 | 删除（最终建议，待确认 / recommended） |
+| 10 | [SerpBear](reviews/SerpBear.md) | 2.2k | 6 | 7 | 7 | 8 | **7.0** | 实测 | 保留（最终建议，待确认 / recommended） |
+| 11 | [context-mode](reviews/context-mode.md) | 33.1k | 7 | 6 | 7 | 8 | **7.0** | 实测(结构) | 保留（最终建议，待确认 / recommended） |
+| 12 | [GrowthBook](reviews/GrowthBook.md) | 8.6k | 7 | 6 | 6 | 7 | **6.5** | 仅评审 | 删除（最终建议，待确认 / recommended） |
+| 13 | [OpenMontage](reviews/OpenMontage.md) | 74.1k | 8 | 8 | 4 | 5 | **6.2** | 仅评审 | 保留（最终建议，待确认 / recommended） |
+| 14 | [Matomo](reviews/Matomo.md) | 22.0k | 7 | 6 | 4 | 7 | **6.0** | 仅评审 | 删除（最终建议，待确认 / recommended） |
+| 15 | [claude-mem](reviews/claude-mem.md) | 108.2k | 6 | 5 | 5 | 8 | **6.0** | 实测(结构) | 删除（最终建议，待确认 / recommended） |
+| 16 | [Mautic](reviews/Mautic.md) | 10.9k | 7 | 6 | 3 | 6 | **5.5** | 仅评审 | 删除（最终建议，待确认 / recommended） |
+| — | [rea](reviews/rea.md) | 416.4k | — | — | — | — | **—** | 未运行 | 禁用（维持，待确认 / remains banned, pending confirmation） |
+| — | [pentagi](reviews/pentagi.md) | 32.9k | — | — | — | — | **—** | 未运行 | 禁用（维持，待确认 / remains banned, pending confirmation） |
+| — | [free-claude-code](reviews/free-claude-code.md) | 65.5k | — | — | — | — | **—** | 未运行 | 禁用（维持，待确认 / remains banned, pending confirmation） |
 
-\* 当前分数与选择为**初步筛选（非最终评分）**；各工具按 [TESTING_PROTOCOL.md](TESTING_PROTOCOL.md) 进入 D7–D42 测试期，结束后再出最终评分。三个禁用项出于安全原因保持禁用。 / Current scores and choices are an **initial screening (not final)**; each tool now runs the D7–D42 test period per the protocol. The three banned tools stay banned for safety. 保留=Keep, 删除=Drop, 禁用=Banned.
+\* 上表分数与保留/删除为**最终建议，待 Jessica 确认**，不是已确认的最终结论。除 ui-ux-pro-max-skill 在已记录检查点保持本地可运行并复测成功外，其余测试中工具在 D7、D21、D35、D42 没有上线使用数据，建议分沿用初筛分数，未经使用结果验证。D14、D28 无同期记录。三个禁用项出于安全原因保持禁用，未进入测试、不打分。各工具初筛原文仍保留在点评文件中。 / Scores and Keep/Drop choices above are **final recommendations pending Jessica confirmation**, not confirmed verdicts. Except ui-ux-pro-max-skill, which stayed locally runnable, the in-test tools had no live-use data at D7, D21, D35 and D42, so recommended scores carry the screening scores and are not validated by usage. D14 and D28 have no contemporaneous record. The three banned tools stay banned for safety, were not tested, and are not scored. Original screening text remains in each review. 保留=Keep, 删除=Drop, 禁用=Banned.
 
 ## 评分方法 / Scoring
 - 效果 Effectiveness、价值 Value、易用 Ease、成本 Cost（越便宜分越高 / higher = cheaper），各 1–10；总分 = 四项平均。
